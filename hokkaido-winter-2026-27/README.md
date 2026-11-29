@@ -565,6 +565,93 @@ Heights are from `data/stations.csv`.
 - Northern Hokkaido lost little at the median (January 120%). Its three
   most recent strong events had 76% to 86% in December.
 
+## 12. Update of 29 November, and the other big ski regions
+
+### Hokkaido
+
+- JMA 1-month forecast of 26 November, Sea of Japan side (below / normal /
+  above): temperature 20 / 40 / 40, precipitation 30 / 30 / 40, snowfall
+  40 / 40 / 20. By week: 10 / 30 / 60 for 28 November to 4 December, then
+  40 / 40 / 20 and 30 / 40 / 30. Summary: less affected by cold air, so
+  temperature near or above normal and Sea of Japan side snowfall near or
+  below normal. [V] [JMA 1-month forecast data](https://www.jma.go.jp/bosai/season/data/P1M/010100.json)
+- JMA 2-week forecast of 29 November: Hokkaido near or above normal for
+  about a week, then near or below normal. Sea of Japan side 5-day mean
+  +3.8 °C around 1 December, below normal by 11 December.
+  [V] [JMA 2-week forecast](https://www.data.jma.go.jp/cpd/twoweek/)
+- Kutchan, 24-29 November (deepest depth): 14, 18, 18, 10, 3, 12 cm. New
+  snow 5, 13, 2, 0, 0, 13 cm. November total to the 29th: about 140 cm,
+  against a normal of about 90 cm to that date. Each fall melted within days.
+  [V] [JMA Kutchan daily data](https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=16&block_no=47433&year=2026&month=11)
+- Polar vortex: the 10 hPa 60°N wind was back to 26.0 m/s on 27 November
+  and the forecast keeps it at about 29-32 m/s (normal) to 3 December.
+- How early was the reversal? In the NASA MERRA-2 files for 1979-2025, only
+  four autumns reversed before 1 January: 4 December 1981, 8 December 1987,
+  15 December 1998 and 30 December 2001. So 10 November 2026 is the earliest
+  in that record by 24 days. Press reports give "18 days earlier than ever
+  before" (The Guardian, 17 November) against an older date in a longer data
+  set; MERRA-2 does not show that event (28 November 2025 reached only
+  +0.27 m/s). [V] [NASA MERRA-2 yearly files](https://acd-ext.gsfc.nasa.gov/Data_services/met/metdata/annual/merra2/wind/). ECMWF
+  scientists told AFP on 6 November: "As far as we know, this is the earliest
+  stratospheric vortex disruption that has been observed." [M] (AFP via
+  FRANCE 24; no ECMWF page says this.)
+- Arctic Oscillation: +1.0 on 27 November. The GEFS mean of 29 November
+  stays positive to 5 December, then turns negative (-0.7 on 6 December,
+  -1.1 on 13 December; members -4.0 to +1.1). The NAO falls from +1.1 to
+  -0.4 by 13 December. [V] [NOAA CPC AO](https://www.cpc.ncep.noaa.gov/products/precip/CWlink/daily_ao_index/ao.shtml)
+
+The picture does not change: a mild start to December, a chance of cold
+outbreaks from the second week, and the record El Niño behind it all.
+December is still a gamble, and late January is still the best window.
+
+### Europe: the Alps
+
+- The news story ("Europe is bracing for a very cold winter") rests on the
+  vortex reversal. The reversal is real and the earliest on record. But the
+  vortex recovered within two weeks, and the seasonal models do not show a
+  cold winter.
+- C3S multi-model, December to February: the Alps 70-100% likely warmer
+  than normal, the north side of the Alps 50-60% likely wetter. Scandinavia
+  40-60% warm and wet. [V] read from the C3S charts through the ECMWF chart
+  API; [C3S seasonal forecasts](https://climate.copernicus.eu/seasonal-forecasts)
+- Météo-France, November to January: 70% warmer than normal, 20% normal,
+  10% colder; north of France 50% likely wetter.
+  [V] [Météo-France](https://meteofrance.com/actualites-et-dossiers/actualites)
+- MeteoSwiss (as quoted by bluewin): few deviations in December, then "a
+  high probability of above-average temperatures for January and February".
+  [S] [MeteoSwiss seasonal forecasts](https://www.meteoswiss.admin.ch/climate/the-climate-of-the-future/seasonal-forecasts.html)
+- UK Met Office, November to January: "double the likelihood of a wet
+  3-month period", a lower than normal chance of cold, "particularly later
+  in the period". The December to February issue comes on 30 November.
+  [V] [Met Office 3-month outlook](https://www.metoffice.gov.uk/services/data/met-office-3-month-outlook)
+- Snow now: SLF says "The snow depths are average for the end of November."
+  [V] [SLF avalanche bulletin, 29 November](https://www.slf.ch/en/)
+- Reading: a cold spell in December is possible (the negative AO and NAO
+  forecast from about 6 December fits this), but the season as a whole leans
+  mild. High resorts (above about 2,000 m) and glaciers are the safe picks.
+
+### North America
+
+- NOAA CPC 90-day outlook of 19 November, December to February: the
+  Pacific Northwest above 60% warm; southern California above 60% wet;
+  "below-normal precipitation probabilities exceeding 50% across the
+  northern Rockies". December alone: northern Rockies dry, southern
+  California to south-west Oregon wet.
+  [V] [CPC 90-day discussion](https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html),
+  [CPC 30-day discussion](https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html)
+- C3S agrees: Pacific Northwest and British Columbia 70-100% warm, northern
+  Rockies warm and 60-100% dry, California, Nevada and the Southwest 70-100%
+  wet, Utah and Colorado 50-70% wet with no clear temperature signal.
+- Snowpack on 29 November, snow water as % of median (our own sum over
+  SNOTEL stations, not an official state figure): WA 39, OR 43, CA 215 (29
+  stations), NV 168, ID 68, MT 61, WY 68, UT 102, CO 81, NM 58, AZ 50.
+  [V] [NRCS SNOTEL](https://www.nrcs.usda.gov/resources/data-and-reports/snow-and-water-interactive-map)
+- Reading: this is the classic strong El Niño pattern. The Sierra (Tahoe,
+  Mammoth) and the southern Rockies are the best bets, and Utah and
+  Colorado are about normal. The Pacific Northwest, British Columbia
+  (Whistler) and the northern Rockies (Montana, Idaho, Wyoming, including
+  Jackson Hole) lean warm and thin.
+
 ## What could not be verified
 
 - Snow on the mountain. Every station record in this report is from a

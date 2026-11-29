@@ -223,6 +223,7 @@ td.left, th.left { text-align: left; white-space: normal; }
   <!-- Dated edit notes, newest first. After each update add one line here:
        <p class="edit"><b>12 Nov 2026 edit:</b> What changed, in one or two sentences.</p>
        and strike the passed date in the box below with class="past" on its dt and dd. -->
+  <p class="edit"><b>29 Nov 2026 edit:</b> The Arctic wind ring reversal on 10 November was the earliest in the record since 1979, more than three weeks before the previous earliest (4 December 1981). The ring is back to normal speed now. Forecasts turn the Arctic pattern toward cold outbreaks again from about 6 December, but where the cold goes is not known. The agency's one-month forecast of 26 November gives a mild first week of December, then normal, with snowfall normal or below. Kutchan had 12 cm of new snow on 29 November after another thaw. The advice holds.</p>
   <p class="edit"><b>24 Nov 2026 edit:</b> The agency's <a href="https://www.jma.go.jp/bosai/season/">new three-month outlook</a> still leans toward less snow on Hokkaido's Sea of Japan side: 40% less, 30% normal, 30% more. The chance of more snow went up from 20% to 30%. The agency now says temperatures will swing widely, with strong cold air at times. Kutchan had 107 cm of new snow by 23 November, well above the usual 62 cm, but rain on the 24th melted it to 2 cm. The Arctic wind ring has recovered and should be back to normal by the end of November. The advice holds: December is still a gamble, and late January is still the best window.</p>
   <p class="edit"><b>12 Nov 2026 edit:</b> <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml">NOAA's November update</a> says El Niño is still getting stronger and will start to weaken in early 2027. It gives a better than 79% chance that the event stays strong to very strong through January to March. The chance that it beats every event since 1950 is now about 60%, down from 83% a month ago. The Arctic wind ring reversed on 10 November, as forecast. Nothing here changes the advice: December stays the risky month and late January stays the best window.</p>
   <div class="watch">
@@ -393,13 +394,13 @@ td.left, th.left { text-align: left; white-space: normal; }
   <figure>
     <h3>The ring of wind collapsed far below anything seen this early, then recovered</h3>
     <div class="chart" id="c-vortex"></div>
-    <figcaption>Speed of the wind in the ring, about 30 km above the Arctic. It normally blows near 28 metres per second in mid November. It fell to almost zero by 5 November and reversed on 10 November, which meteorologists call a sudden stratospheric warming. It was back to 21 by 21 November, and the forecast has it at about 30, a normal speed, by the end of November. The lowest value seen before on these dates, in records back to 1978, was about 12. After an event like this, cold outbreaks further south are more likely for several weeks. Source: <a href="https://ozonewatch.gsfc.nasa.gov/meteorology/NH.html">NASA Ozone Watch</a>, read on 24 November 2026.</figcaption>
+    <figcaption>Speed of the wind in the ring, about 30 km above the Arctic. It normally blows near 28 metres per second in mid November. It fell to almost zero by 5 November and reversed on 10 November, which meteorologists call a sudden stratospheric warming. In NASA's record since 1979, no earlier autumn reversal exists: the previous earliest was 4 December 1981. It was back to 21 by 21 November, and the forecast has it at about 30, a normal speed, by the end of November. The lowest value seen before on these dates, in records back to 1978, was about 12. After an event like this, cold outbreaks further south are more likely for several weeks. Source: <a href="https://ozonewatch.gsfc.nasa.gov/meteorology/NH.html">NASA Ozone Watch</a>, read on 24 November 2026.</figcaption>
   </figure>
 
   <figure>
-    <h3>Two early snowfalls in November, and both melted</h3>
+    <h3>Three early snowfalls in November, and none has lasted</h3>
     <div class="chart" id="c-nov"></div>
-    <figcaption>Snow on the ground at Kutchan, 6 to 24 November 2026: the deepest reading of each day, and 16:00 on 24 November after a day of rain. November brought 107 cm of new snow by the 23rd, against a usual 62 cm by that date. The "once in a decade" warning meant a week in the coldest tenth for early November. That is a cold week for the date, not a rare event for winter. Snow that falls this early in the town does not last, so it says little about December. Sources: <a href="https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=16&amp;block_no=47433&amp;year=2026&amp;month=11">Japan Meteorological Agency, Kutchan daily data</a> and the <a href="https://www.jma.go.jp/bosai/season/">early warning criteria</a>.</figcaption>
+    <figcaption>Snow on the ground at Kutchan, 6 to 29 November 2026: the deepest reading of each day. November brought about 140 cm of new snow by the 29th, against a usual 90 cm by that date, but thaws and rain took it away each time. The "once in a decade" warning meant a week in the coldest tenth for early November. That is a cold week for the date, not a rare event for winter. Snow that falls this early in the town does not last, so it says little about December. Sources: <a href="https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=16&amp;block_no=47433&amp;year=2026&amp;month=11">Japan Meteorological Agency, Kutchan daily data</a> and the <a href="https://www.jma.go.jp/bosai/season/">early warning criteria</a>.</figcaption>
   </figure>
 </section>
 
@@ -630,8 +631,8 @@ td.left, th.left { text-align: left; white-space: normal; }
       return s;
     },
     "c-nov": function (w) {
-      var d = [["6 Nov", 0], ["7", 13], ["8", 16], ["9 Nov", 48], ["10", 56], ["11", 40], ["12 Nov", 31], ["13", 12], ["14", 3], ["15 Nov", 0], ["16", 0], ["17", 0], ["18 Nov", 0], ["19", 16], ["20", 30], ["21 Nov", 33], ["22", 27], ["23", 22], ["24 Nov", 2]];
-      var h = 220, left = 44, top = 14, bot = h - 30, s = svg(w, h, "Snow depth at Kutchan rose from zero on 6 November to 56 centimetres on 10 November and melted away by 15 November. A second fall brought 33 centimetres on 21 November, and rain on 24 November left 2.");
+      var d = [["6 Nov", 0], ["7", 13], ["8", 16], ["9 Nov", 48], ["10", 56], ["11", 40], ["12 Nov", 31], ["13", 12], ["14", 3], ["15 Nov", 0], ["16", 0], ["17", 0], ["18 Nov", 0], ["19", 16], ["20", 30], ["21 Nov", 33], ["22", 27], ["23", 22], ["24 Nov", 14], ["25", 18], ["26", 18], ["27 Nov", 10], ["28", 3], ["29", 12]];
+      var h = 220, left = 44, top = 14, bot = h - 30, s = svg(w, h, "Snow depth at Kutchan rose from zero on 6 November to 56 centimetres on 10 November and melted away by 15 November. A second fall brought 33 centimetres on 21 November, and thaws brought it down to 3 by 28 November. 12 centimetres fell on 29 November.");
       var py = function (v) { return bot - (bot - top) * v / 60; }, step = (w - left - 8) / d.length, bw = Math.min(46, step - 10);
       [20, 40, 60].forEach(function (v) {
         el("line", { x1: left, x2: w, y1: py(v), y2: py(v), class: "s-line", "stroke-width": 1 }, s);
@@ -640,8 +641,8 @@ td.left, th.left { text-align: left; white-space: normal; }
       d.forEach(function (r, i) {
         var x = left + i * step + (step - bw) / 2;
         if (r[1] > 0) { var b = bar(s, x, py(r[1]), bw, bot - py(r[1]), "f-cold", "up"); tip(b, r[0] + ": " + r[1] + " cm on the ground"); }
-        if (r[1] > 0 && (w > 560 || [56, 33, 2].indexOf(r[1]) >= 0)) el("text", { x: x + bw / 2, y: py(r[1]) - 6, "font-size": 12.5, "text-anchor": "middle", "font-weight": 600 }, s, r[1] + "");
-        if (i % 3 === 0 && (w > 480 || i !== d.length - 4)) { var last = i === d.length - 1; el("text", { x: last ? w - 2 : x + bw / 2, y: h - 8, "font-size": 12.5, "text-anchor": last ? "end" : "middle", class: "t-muted" }, s, r[0]); }
+        if (r[1] > 0 && (w > 560 || (r[1] === 56 && i === 4) || (r[1] === 33 && i === 15) || i === d.length - 1)) el("text", { x: x + bw / 2, y: py(r[1]) - 6, "font-size": 12.5, "text-anchor": "middle", "font-weight": 600 }, s, r[1] + "");
+        if (i % (w > 480 ? 3 : 6) === 0) { var last = i === d.length - 1; el("text", { x: last ? w - 2 : x + bw / 2, y: h - 8, "font-size": 12.5, "text-anchor": last ? "end" : "middle", class: "t-muted" }, s, r[0]); }
       });
       el("line", { x1: left, x2: w, y1: bot, y2: bot, class: "s-muted", "stroke-width": 1 }, s);
       return s;
