@@ -5,6 +5,7 @@ page, the data and the scripts.
 
 | Post | Folder |
 | --- | --- |
+| What if you could make a living just by being human? (2026-12-22) | [`being-human/`](being-human/) |
 | China and the US in AI: how far apart, and why (2026-11-13) | [`china-us-ai-2026/`](china-us-ai-2026/) |
 | Why this winter's snow will come late, and when to go (2026-11-11) | [`hokkaido-winter-2026-27/`](hokkaido-winter-2026-27/) |
 

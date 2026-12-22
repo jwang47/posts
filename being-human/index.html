@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What if you could make a living just by being human?</title>
+<meta name="description" content="If AI agents need fresh observations of the world, how much would they pay the people who live in it?">
+<link rel="canonical" href="https://jwang47.github.io/posts/being-human/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What if you could make a living just by being human?">
+<meta property="og:url" content="https://jwang47.github.io/posts/being-human/">
+<meta property="og:description" content="If AI agents need fresh observations of the world, how much would they pay the people who live in it?">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --page: #f3f6f9; --surface: #fcfcfb; --ink: #101820; --ink-2: #4b5560; --muted: #858b92; --line: #dde2e7;
+  --cold: #2a78d6; --cold-soft: #d6e6f9; --warm: #eb6834; --neutral: #b9bfc6;
+  --m1: #9ec5f4; --m2: #2a78d6; --m3: #104281;
+  --r0: #eef3f8; --r1: #cde2fb; --r2: #86b6ef; --r3: #3987e5; --r4: #1c5cab; --r5: #0d366b; --gap: #e6e2d6;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0c1116; --surface: #161c22; --ink: #eef1f4; --ink-2: #b9c1c9; --muted: #858b92; --line: #2a323a;
+    --cold: #3987e5; --cold-soft: #17304f; --warm: #d95926; --neutral: #59626b;
+    --m1: #184f95; --m2: #3987e5; --m3: #b7d3f6;
+    --r0: #1b222a; --r1: #17304f; --r2: #184f95; --r3: #3987e5; --r4: #86b6ef; --r5: #cde2fb; --gap: #2b2a26;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0c1116; --surface: #161c22; --ink: #eef1f4; --ink-2: #b9c1c9; --muted: #858b92; --line: #2a323a;
+  --cold: #3987e5; --cold-soft: #17304f; --warm: #d95926; --neutral: #59626b;
+  --m1: #184f95; --m2: #3987e5; --m3: #b7d3f6;
+  --r0: #1b222a; --r1: #17304f; --r2: #184f95; --r3: #3987e5; --r4: #86b6ef; --r5: #cde2fb; --gap: #2b2a26;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 18px/1.55 var(--body); }
+nav.top { max-width: 980px; margin: 0 auto; padding: 16px 20px 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15.5px; }
+nav.top a { color: var(--ink-2); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+nav.top a:hover { color: var(--ink); }
+nav.top a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--cold); font-weight: 600; }
+main { max-width: 980px; margin: 0 auto; padding: 28px 20px 72px; display: flex; flex-direction: column; gap: 52px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.12; }
+h1 { font-size: clamp(32px, 6vw, 48px); font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: clamp(24px, 4.2vw, 31px); font-weight: 700; }
+
+main { max-width: 714px; gap: 32px; }
+header, section, aside { display: grid; gap: 18px; }
+p { margin: 0; }
+header { border-top: 4px solid var(--cold); padding-top: 20px; }
+a { color: inherit; text-decoration-color: var(--cold); text-underline-offset: 3px; }
+nav, time, footer, small { font-size: 16px; color: var(--ink-2); }
+aside { padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+output { font: 700 clamp(32px,6vw,46px)/1.1 var(--display); }
+input { width: 100%; margin: 0; accent-color: var(--cold); }
+footer { border-top: 1px solid var(--line); padding-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">← All posts</a></nav>
+<header>
+<time datetime="2026-12-22">22 December 2026</time>
+<h1>What if you could make a living just by being human?</h1>
+</header>
+<section>
+<p>I want to ski on a Tuesday because it snowed on Monday night.</p>
+<p>That’s my entire economic theory of technological progress. I’d like us to get good enough at making the things we need that we can afford to drop everything when it snows.</p>
+<p>For someone else it might be picking up their kid from school every day. Or spending three months learning to play the piano terribly. Or getting really good at something completely useless.</p>
+<p>I’m pretty optimistic about what AI will let us make. The part I keep getting stuck on is who gets to take Tuesday off.</p>
+</section>
+<section>
+<h2>What will machines buy from us?</h2>
+<p>Suppose a handful of companies end up producing most of the world’s intelligence. Everyone else rents it through an API. Eventually AI agents do most of the work, including deciding which other agents to hire.</p>
+<p>I’ve been trying to think of something even a trillion of those agents would still need from me.</p>
+<p>Here’s one thing I know that they don’t. How did those ski boots feel on day 100?</p>
+<p>An agent can read every review ever written about the boots. It can model the liner packing down. But if the buckle broke on Tuesday and I fixed it with a zip tie and never told anybody, good luck finding that on the internet.</p>
+<p>Now imagine you’re the person designing next year’s boot. You’d probably like to talk to the people who managed to break this one. Especially the ones who never filed a warranty claim.</p>
+</section>
+<section>
+<h2>An agent on my side of the deal</h2>
+<p>Imagine an app that brings me an offer from the manufacturer. They’ll pay $30 for a photo of the buckle and answers to three questions. They can use it to redesign the boot. They can’t use my photo in an ad. They don’t get my location history.</p>
+<p>My agent checks the terms, strips the location from the photo and shows me exactly what the company would receive. I get the final say.</p>
+<p>Maybe I take the money. Maybe it’s a powder day and I ignore the whole thing.</p>
+<p>What interests me is the second offer. Six months later, another buyer wants to know whether the zip tie held. They need someone they can come back to. That’s worth finding out before I build an app to sell everybody’s old data.</p>
+</section>
+<section>
+<h2>Could it pay the rent?</h2>
+<p>Today, <a href="https://computermobilepanel.nielsen.com/ui/US/en/sdp/landing">Nielsen’s US computer and mobile panel</a> offers up to $60 a year in reward points. For active research, <a href="https://www.prolific.com/participants-how-it-works">Prolific</a> recommends $12 an hour and requires at least $8. An hourly rate says nothing about how many hours you can get.</p>
+<p>Say I want to earn $3,000 a month before taxes. If the manufacturer pays $30 and the app keeps 20%, I get $24. I need 125 paid requests a month. I’m already a little worried about what’s happening to my Tuesday.</p>
+<aside aria-label="Illustrative earnings calculator">
+<label for="target">Monthly income per person before tax</label>
+<input type="range" id="target" min="100" max="5000" step="100" value="3000">
+<output for="target" id="income">$3,000</output>
+<p>For one million people to earn that much, buyers would need to spend <strong id="spend">$45 billion</strong> a year.</p>
+<small>Assume people keep 80% of each payment. Multiply the monthly target by 12 and one million, then divide by 0.8. These are hypothetical figures.</small>
+</aside>
+<p>A trillion agents could all read the same answer. That could still be one $30 sale. The bet is that they’ll keep coming up with new questions worth paying for.</p>
+</section>
+<section>
+<h2>Who owns the app?</h2>
+<p>The last thing I want to build is another trillion-dollar company that knows everything about everybody and sends us each a $5 gift card.</p>
+<p>I’d like to try a cooperative. Members could decide together which buyers to admit, set minimum rates and share any surplus. Each person could still turn down any request.</p>
+<p>Even if this works, I’d want someone who shares absolutely nothing to be able to afford groceries. I’m sympathetic to a basic income. A market for personal information would be a terrible substitute for a safety net.</p>
+<p>For now I’d settle for a much smaller experiment. Can I find 100 people who earn their first $100 this way? How much time did it take them, including the time they spent answering questions just to find out they didn’t qualify? And did anyone come back to pay them a second time?</p>
+<p>If you buy research, what’s a question you’d pay an ordinary person to answer today that you’d want to ask that same person again in six months?</p>
+<p>I’d love to hear it. Especially if it’s about the zip tie.</p>
+</section>
+<footer><a href="../">All posts</a> · <a href="https://github.com/jwang47/posts">Source on GitHub</a></footer>
+</main>
+<script>
+const slider = document.getElementById('target')
+function update() {
+  const amount = Number(slider.value)
+  const dollars = '$' + amount.toLocaleString('en-US')
+  document.getElementById('income').textContent = dollars
+  slider.setAttribute('aria-valuetext', dollars + ' per month')
+  document.getElementById('spend').textContent = '$' + (amount * 12 / 800).toLocaleString('en-US') + ' billion'
+}
+slider.addEventListener('input', update)
+update()
+</script>
+</body>
+</html>
