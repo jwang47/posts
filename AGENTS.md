@@ -37,7 +37,7 @@ fact here or in the README.
 - Before you ask for a review, open the page at phone width (390 px) and
   desktop width: no console errors, no dead links, no sideways scroll.
 - Review round: one reviewer that is not the author (Gemini 4 Neon when the
-  review workflow can run it, else Codex GPT-6.2 Astra, else a fresh Opus
+  review workflow can run it, else Codex GPT-6.3 Astra, else a fresh Opus
   5.5 agent). Say in the PR which model reviewed.
 - Use ASD-STE100 Simplified Technical English for explanations and PR
   bodies: short sentences, active voice.
